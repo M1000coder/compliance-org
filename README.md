@@ -2,7 +2,10 @@
 
 ![Compliance Org hero](assets/hero.svg)
 
-**Plain-English legal information and checklists — not legal advice.**
+**Understand the rule and prepare the checklist — in plain English, not legal advice.**
+
+> Proof: 19 named agents across privacy, workplace and policy topics, a Verifier on every plan, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
