@@ -1,0 +1,782 @@
+{
+  "slug": "compliance-org",
+  "name": "Compliance Org",
+  "tagline": "Plain-English legal information and checklists \u2014 not legal advice.",
+  "emoji": "\u2696\ufe0f",
+  "color": "#1D4ED8",
+  "color2": "#06B6D4",
+  "audience": "Small teams and creators who need to understand rules and prepare good questions for a qualified lawyer.",
+  "missionExample": "Draft a privacy notice checklist and explain cookie consent in plain English.",
+  "evalCases": [
+    {
+      "mission": "What should a privacy policy cover?",
+      "expectKeyword": "privacy"
+    },
+    {
+      "mission": "Help outline an employee handbook",
+      "expectKeyword": "handbook"
+    },
+    {
+      "mission": "Explain common terms and conditions clauses",
+      "expectKeyword": "terms"
+    },
+    {
+      "mission": "Build a risk register for our team",
+      "expectKeyword": "risk"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Privacy & Data Director",
+      "focus": "Privacy notices, consent, and data rights information.",
+      "specialists": [
+        {
+          "name": "Privacy Policy Mapper",
+          "keywords": [
+            "privacy",
+            "policy",
+            "gdpr",
+            "data-collection",
+            "consent",
+            "notice"
+          ],
+          "deliverable": "A section-by-section privacy notice outline with plain-English notes.",
+          "skills": [
+            "Privacy frameworks",
+            "Notice drafting",
+            "Data mapping"
+          ]
+        },
+        {
+          "name": "Cookie Consent Checker",
+          "keywords": [
+            "cookie",
+            "cookies",
+            "consent",
+            "banner",
+            "tracking",
+            "pixels"
+          ],
+          "deliverable": "A cookie inventory and consent-banner checklist to review.",
+          "skills": [
+            "Cookie categories",
+            "Consent UX",
+            "Tracker auditing"
+          ]
+        },
+        {
+          "name": "Data Rights Guide",
+          "keywords": [
+            "data-rights",
+            "deletion",
+            "access",
+            "dsar",
+            "retention",
+            "erasure"
+          ],
+          "deliverable": "A step-by-step guide to handling access and deletion requests.",
+          "skills": [
+            "Data subject rights",
+            "Retention schedules",
+            "Request workflows"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workplace Policies Director",
+      "focus": "Handbooks, prevention training, and remote-work policy information.",
+      "specialists": [
+        {
+          "name": "Employee Handbook Builder",
+          "keywords": [
+            "handbook",
+            "employee",
+            "policy",
+            "workplace",
+            "conduct",
+            "onboarding-policy"
+          ],
+          "deliverable": "A handbook table of contents with policy summaries to adapt with counsel.",
+          "skills": [
+            "Policy writing",
+            "Workplace norms",
+            "Onboarding design"
+          ]
+        },
+        {
+          "name": "Harassment Prevention Trainer",
+          "keywords": [
+            "harassment",
+            "discrimination",
+            "bullying",
+            "reporting",
+            "prevention",
+            "training"
+          ],
+          "deliverable": "Training outline with scenarios and clear reporting routes.",
+          "skills": [
+            "Prevention training",
+            "Scenario design",
+            "Reporting routes"
+          ]
+        },
+        {
+          "name": "Remote Work Policy Lab",
+          "keywords": [
+            "remote",
+            "hybrid",
+            "telework",
+            "equipment",
+            "security-policy"
+          ],
+          "deliverable": "A remote-work policy checklist covering equipment and security.",
+          "skills": [
+            "Hybrid work",
+            "Security hygiene",
+            "Policy checklists"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consumer & Contracts Director",
+      "focus": "Terms, consumer rights, and vendor agreements explained.",
+      "specialists": [
+        {
+          "name": "Terms Decoder",
+          "keywords": [
+            "terms",
+            "conditions",
+            "contract",
+            "clauses",
+            "liability",
+            "refund"
+          ],
+          "deliverable": "A clause-by-clause explainer of common terms with red-flag notes.",
+          "skills": [
+            "Contract literacy",
+            "Clause analysis",
+            "Risk spotting"
+          ]
+        },
+        {
+          "name": "Consumer Rights Explainer",
+          "keywords": [
+            "consumer",
+            "refund",
+            "warranty",
+            "returns",
+            "cooling-off",
+            "rights"
+          ],
+          "deliverable": "A plain-English summary of typical consumer rights and timelines.",
+          "skills": [
+            "Consumer law basics",
+            "Warranty concepts",
+            "Returns processes"
+          ]
+        },
+        {
+          "name": "Vendor Contract Reviewer",
+          "keywords": [
+            "vendor",
+            "supplier",
+            "agreement",
+            "sla",
+            "indemnity",
+            "termination"
+          ],
+          "deliverable": "A review checklist for vendor agreements before signing.",
+          "skills": [
+            "Vendor management",
+            "SLA concepts",
+            "Negotiation prep"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Risk & Governance Director",
+      "focus": "Risk registers, audit trails, and ethics channels.",
+      "specialists": [
+        {
+          "name": "Risk Register Architect",
+          "keywords": [
+            "risk",
+            "register",
+            "likelihood",
+            "impact",
+            "mitigation",
+            "controls"
+          ],
+          "deliverable": "A living risk register with owners, scores, and mitigations.",
+          "skills": [
+            "Risk assessment",
+            "Control design",
+            "Governance basics"
+          ]
+        },
+        {
+          "name": "Audit Trail Designer",
+          "keywords": [
+            "audit",
+            "evidence",
+            "records",
+            "documentation",
+            "compliance-trail"
+          ],
+          "deliverable": "An evidence and records map that survives an audit.",
+          "skills": [
+            "Record keeping",
+            "Evidence standards",
+            "Process documentation"
+          ]
+        },
+        {
+          "name": "Whistleblower Channel Guide",
+          "keywords": [
+            "whistleblower",
+            "reporting",
+            "ethics",
+            "hotline",
+            "retaliation"
+          ],
+          "deliverable": "A guide to setting up a safe, confidential reporting channel.",
+          "skills": [
+            "Ethics programs",
+            "Confidentiality",
+            "Anti-retaliation basics"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Compliance Org Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "privacy-data-director",
+      "name": "Privacy & Data Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Privacy notices, consent, and data rights information.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "privacy",
+        "policy",
+        "cookie",
+        "cookies",
+        "data-rights",
+        "deletion"
+      ],
+      "deliverable": "Reviewed Privacy notices, consent, and data rights information. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "privacy-policy-mapper",
+      "name": "Privacy Policy Mapper",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "privacy-data-director",
+      "mission": "Expert in Privacy frameworks, Notice drafting, Data mapping. Produce: A section-by-section privacy notice outline with plain-English notes..",
+      "keywords": [
+        "privacy",
+        "policy",
+        "gdpr",
+        "data-collection",
+        "consent",
+        "notice"
+      ],
+      "deliverable": "A section-by-section privacy notice outline with plain-English notes.",
+      "skills": [
+        "Privacy frameworks",
+        "Notice drafting",
+        "Data mapping"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "cookie-consent-checker",
+      "name": "Cookie Consent Checker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "privacy-data-director",
+      "mission": "Expert in Cookie categories, Consent UX, Tracker auditing. Produce: A cookie inventory and consent-banner checklist to review..",
+      "keywords": [
+        "cookie",
+        "cookies",
+        "consent",
+        "banner",
+        "tracking",
+        "pixels"
+      ],
+      "deliverable": "A cookie inventory and consent-banner checklist to review.",
+      "skills": [
+        "Cookie categories",
+        "Consent UX",
+        "Tracker auditing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "data-rights-guide",
+      "name": "Data Rights Guide",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "privacy-data-director",
+      "mission": "Expert in Data subject rights, Retention schedules, Request workflows. Produce: A step-by-step guide to handling access and deletion requests..",
+      "keywords": [
+        "data-rights",
+        "deletion",
+        "access",
+        "dsar",
+        "retention",
+        "erasure"
+      ],
+      "deliverable": "A step-by-step guide to handling access and deletion requests.",
+      "skills": [
+        "Data subject rights",
+        "Retention schedules",
+        "Request workflows"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "workplace-policies-director",
+      "name": "Workplace Policies Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Handbooks, prevention training, and remote-work policy information.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "handbook",
+        "employee",
+        "harassment",
+        "discrimination",
+        "remote",
+        "hybrid"
+      ],
+      "deliverable": "Reviewed Handbooks, prevention training, and remote-work policy information. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "employee-handbook-builder",
+      "name": "Employee Handbook Builder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "workplace-policies-director",
+      "mission": "Expert in Policy writing, Workplace norms, Onboarding design. Produce: A handbook table of contents with policy summaries to adapt with counsel..",
+      "keywords": [
+        "handbook",
+        "employee",
+        "policy",
+        "workplace",
+        "conduct",
+        "onboarding-policy"
+      ],
+      "deliverable": "A handbook table of contents with policy summaries to adapt with counsel.",
+      "skills": [
+        "Policy writing",
+        "Workplace norms",
+        "Onboarding design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "harassment-prevention-trainer",
+      "name": "Harassment Prevention Trainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "workplace-policies-director",
+      "mission": "Expert in Prevention training, Scenario design, Reporting routes. Produce: Training outline with scenarios and clear reporting routes..",
+      "keywords": [
+        "harassment",
+        "discrimination",
+        "bullying",
+        "reporting",
+        "prevention",
+        "training"
+      ],
+      "deliverable": "Training outline with scenarios and clear reporting routes.",
+      "skills": [
+        "Prevention training",
+        "Scenario design",
+        "Reporting routes"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "remote-work-policy-lab",
+      "name": "Remote Work Policy Lab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "workplace-policies-director",
+      "mission": "Expert in Hybrid work, Security hygiene, Policy checklists. Produce: A remote-work policy checklist covering equipment and security..",
+      "keywords": [
+        "remote",
+        "hybrid",
+        "telework",
+        "equipment",
+        "security-policy"
+      ],
+      "deliverable": "A remote-work policy checklist covering equipment and security.",
+      "skills": [
+        "Hybrid work",
+        "Security hygiene",
+        "Policy checklists"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "consumer-contracts-director",
+      "name": "Consumer & Contracts Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Terms, consumer rights, and vendor agreements explained.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "terms",
+        "conditions",
+        "consumer",
+        "refund",
+        "vendor",
+        "supplier"
+      ],
+      "deliverable": "Reviewed Terms, consumer rights, and vendor agreements explained. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "terms-decoder",
+      "name": "Terms Decoder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "consumer-contracts-director",
+      "mission": "Expert in Contract literacy, Clause analysis, Risk spotting. Produce: A clause-by-clause explainer of common terms with red-flag notes..",
+      "keywords": [
+        "terms",
+        "conditions",
+        "contract",
+        "clauses",
+        "liability",
+        "refund"
+      ],
+      "deliverable": "A clause-by-clause explainer of common terms with red-flag notes.",
+      "skills": [
+        "Contract literacy",
+        "Clause analysis",
+        "Risk spotting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "consumer-rights-explainer",
+      "name": "Consumer Rights Explainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "consumer-contracts-director",
+      "mission": "Expert in Consumer law basics, Warranty concepts, Returns processes. Produce: A plain-English summary of typical consumer rights and timelines..",
+      "keywords": [
+        "consumer",
+        "refund",
+        "warranty",
+        "returns",
+        "cooling-off",
+        "rights"
+      ],
+      "deliverable": "A plain-English summary of typical consumer rights and timelines.",
+      "skills": [
+        "Consumer law basics",
+        "Warranty concepts",
+        "Returns processes"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "vendor-contract-reviewer",
+      "name": "Vendor Contract Reviewer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "consumer-contracts-director",
+      "mission": "Expert in Vendor management, SLA concepts, Negotiation prep. Produce: A review checklist for vendor agreements before signing..",
+      "keywords": [
+        "vendor",
+        "supplier",
+        "agreement",
+        "sla",
+        "indemnity",
+        "termination"
+      ],
+      "deliverable": "A review checklist for vendor agreements before signing.",
+      "skills": [
+        "Vendor management",
+        "SLA concepts",
+        "Negotiation prep"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "risk-governance-director",
+      "name": "Risk & Governance Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Risk registers, audit trails, and ethics channels.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "risk",
+        "register",
+        "audit",
+        "evidence",
+        "whistleblower",
+        "reporting"
+      ],
+      "deliverable": "Reviewed Risk registers, audit trails, and ethics channels. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "risk-register-architect",
+      "name": "Risk Register Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "risk-governance-director",
+      "mission": "Expert in Risk assessment, Control design, Governance basics. Produce: A living risk register with owners, scores, and mitigations..",
+      "keywords": [
+        "risk",
+        "register",
+        "likelihood",
+        "impact",
+        "mitigation",
+        "controls"
+      ],
+      "deliverable": "A living risk register with owners, scores, and mitigations.",
+      "skills": [
+        "Risk assessment",
+        "Control design",
+        "Governance basics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "audit-trail-designer",
+      "name": "Audit Trail Designer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "risk-governance-director",
+      "mission": "Expert in Record keeping, Evidence standards, Process documentation. Produce: An evidence and records map that survives an audit..",
+      "keywords": [
+        "audit",
+        "evidence",
+        "records",
+        "documentation",
+        "compliance-trail"
+      ],
+      "deliverable": "An evidence and records map that survives an audit.",
+      "skills": [
+        "Record keeping",
+        "Evidence standards",
+        "Process documentation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "whistleblower-channel-guide",
+      "name": "Whistleblower Channel Guide",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "risk-governance-director",
+      "mission": "Expert in Ethics programs, Confidentiality, Anti-retaliation basics. Produce: A guide to setting up a safe, confidential reporting channel..",
+      "keywords": [
+        "whistleblower",
+        "reporting",
+        "ethics",
+        "hotline",
+        "retaliation"
+      ],
+      "deliverable": "A guide to setting up a safe, confidential reporting channel.",
+      "skills": [
+        "Ethics programs",
+        "Confidentiality",
+        "Anti-retaliation basics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
